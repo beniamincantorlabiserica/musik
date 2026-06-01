@@ -1,0 +1,31 @@
+<svg width="100%" viewBox="148 8 508 176" role="img" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7FB0"/>
+      <stop offset="48%" stop-color="#FB3B4E"/>
+      <stop offset="100%" stop-color="#FF8A3D"/>
+    </linearGradient>
+    <radialGradient id="vinyl-bg" cx="38%" cy="32%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#EFE7E3"/>
+    </radialGradient>
+    <linearGradient id="label-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7FB0"/>
+      <stop offset="48%" stop-color="#FB3B4E"/>
+      <stop offset="100%" stop-color="#FF8A3D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tile -->
+  <rect x="152" y="12" width="168" height="168" rx="40" fill="url(#grad)"/>
+  <circle cx="236" cy="96" r="53.75" fill="url(#vinyl-bg)"/>
+  <circle cx="236" cy="96" r="48" fill="none" stroke="#00000010" stroke-width="0.8"/>
+  <circle cx="236" cy="96" r="42" fill="none" stroke="#00000008" stroke-width="0.6"/>
+  <circle cx="236" cy="96" r="35" fill="none" stroke="#00000008" stroke-width="0.6"/>
+  <circle cx="236" cy="96" r="17.2" fill="url(#label-grad)"/>
+  <circle cx="236" cy="96" r="4.3" fill="white"/>
+
+  <!-- Wordmark -->
+  <text x="352" y="103" font-family="'Sora', system-ui, sans-serif" font-weight="700" font-size="96" letter-spacing="-3.36" fill="#FFFFFF" dominant-baseline="auto">musik</text>
+  <text x="607" y="103" font-family="'Sora', system-ui, sans-serif" font-weight="700" font-size="96" letter-spacing="-3.36" fill="#FB3B4E" dominant-baseline="auto">.</text>
+</svg>
